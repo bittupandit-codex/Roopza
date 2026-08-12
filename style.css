@@ -61,8 +61,8 @@ header .oneline{
     text-shadow: 2px 2px 4px #aaa;
     animation: welcome 2s ease-in-out infinite;
     background:
-linear-gradient(white,white)padding-box,
-linear-gradient(90deg,red,orange,yellow,green,blue,red)border-box;
+            linear-gradient(white,white)padding-box,
+            linear-gradient(90deg,red,orange,yellow,green,blue,red)border-box;
 
 }
 .b2{
@@ -141,8 +141,8 @@ linear-gradient(90deg,red,orange,yellow,green,blue,red)border-box;
     font-weight: bold;
     color:#e31b23;
     text-shadow:
-1px 1px 0 #000,
-2px 2px 2px #333;
+            1px 1px 0 #000,
+            2px 2px 2px #333;
 
 }
 /* Body margin and padding 0  */
