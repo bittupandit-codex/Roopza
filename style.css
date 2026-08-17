@@ -166,42 +166,127 @@
     text-shadow: 8px 8px 4px rgba(0, 0, 0, 0.1);
     box-sizing: border-box;
 }
-
+/* mobile and tablet styles */
 @media(max-width: 600px){
+    *{
+        margin: 0;
+        padding: 0;
+        overflow: visible;
+    }
+    .header{
+        position: fixed;
+        display: flex;
+        top: 0;
+        left: 0;
+        background-color: rgb(248 248 248 / 0.52);
+        padding: 10px 0;
+        width: 100%;
+        height: 40px;
+    }
+    .logo{
+        position: absolute;
+        left: 10px;
+        top:5px;
+        height: 20px;
+        font-weight: bold;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+    }
+    .item{
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 40px;
+        color: #333333;
+        padding: 10px 0;
+        text-align: right;
+        gap:5px;
+    }
     .container{
         width: 100%;
-        padding: 5px;
+        padding: 0;
+        position: absolute;
+        top: 0;
+        left: 0;
+    }
+    .container img{
+        width: 100%;
+        height: auto;
     }
     .subp1{
-        font-size: 14px;
+        font-size: 8px;
         position: absolute;
-        top: 60px;
-        left: 18%;
+        top: 45px;
+        left: 52%;
         transform: translate(-50%, -50%);
-        width: 80%;
+        width: 100%;
+        box-sizing: border-box;
     }
     .subp2{
-        font-size: 18px;
+        font-size: 8px;
+        position: absolute;
+        top: 55px;
+        left: 52%;
+        transform: translate(-50%, -50%);
+        width: 100%;
     }
     .subpr{
-        font-size: 12px;
+        font-size: 6px;
+        position: absolute;
+        top: 90px;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 100%;
+        box-sizing: border-box;
     }
     .button-btn{
-        font-size: 12px;
-        padding: 8px 16px;
+
+        display: none;
+        font-size: 6px;
+        position: absolute;
+        top: 140px;
+        left: 15%;
+        input[type="button"] {
+            transform: scale(0.7%);
+        }
+        box-sizing: border-box;
     }
     .subpr1{
-        font-size: 12px;
+        font-size: 6px;
+        position: absolute;
+        top: 60px;
+        right: 11%;
+        transform: translate(-50%, -50%);
+        text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+        width: 100%;
     }
     .sub3{
-        font-size: 16px;
+        font-size: 9px;
+        position: absolute;
+        top: 26px;
+        right: 13%;
+        text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+        width: 100%;
     }
     .sub4{
-        font-size: 18px;
+        font-size: 11px;
+        position: absolute;
+        top: 38px;
+        left: 114%;
+        transform: translate(-50%, -50%);
+        text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+        width: 100%;
     }
     .button-btn1{
-        font-size: 10px;
-        padding: 6px 12px;
+        display: none;
+        font-size: 9px;
+        position: absolute;
+        top: 26px;
+        left: 1%;
+        transform: translate(-50%, -50%);
+        text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+        width: 100%;
+        border-radius: 5px;
 
     }
 }
