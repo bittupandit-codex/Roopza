@@ -174,13 +174,51 @@
     text-shadow: 8px 8px 4px rgba(0, 0, 0, 0.1);
     box-sizing: border-box;
 }
+
+
+/* Catogery for laptop size*/
+.ima-container{
+    display: grid;
+    grid-gap: 2px;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    width: 100%;
+    border: 2px solid #e60d33;
+    height: auto;
+    padding: 5px;
+    box-sizing: border-box;
+
+}
+.images-items{
+    width: 100%;
+    height: auto;
+    padding: 5px;
+    box-sizing: border-box;
+    image-rendering: auto;
+}
+.images-items img{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    overflow: visible;
+}
+/* kirana store ke banner*/
+.kitnastorecontainerimg  img{
+   display: none;
+}
+.kitnastorecontainerimg  h2 {
+    display: none;
+}
+
+
 /* mobile and tablet styles */
-@media(max-width: 600px){
-    *{
+@media(max-width: 600px) {
+    * {
         margin: 0;
         padding: 0;
     }
-    .header{
+
+    .header {
         position: fixed;
         z-index: 1000;
         top: 0;
@@ -190,16 +228,18 @@
         width: 100%;
         height: 8px;
     }
-    .logo{
+
+    .logo {
         position: absolute;
         left: 10px;
-        top:4px;
+        top: 4px;
         height: 20px;
         font-size: 18px;
         font-weight: bold;
         text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
     }
-    .item{
+
+    .item {
         position: fixed;
         top: 0;
         left: 0;
@@ -208,9 +248,10 @@
         color: #333333;
         padding: 10px 0;
         text-align: right;
-        gap:5px;
+        gap: 5px;
     }
-    .container{
+
+    .container {
         width: 100%;
         padding: 0;
         position: relative;
@@ -219,14 +260,16 @@
         top: 3px;
         left: 0;
     }
-    .container img{
+
+    .container img {
         width: 100%;
         height: 100%;
         object-fit: cover;
         display: block;
         overflow: visible;
     }
-    .subp1{
+
+    .subp1 {
         font-size: 8px;
         position: absolute;
         top: 45px;
@@ -235,7 +278,8 @@
         width: 100%;
         box-sizing: border-box;
     }
-    .subp2{
+
+    .subp2 {
         font-size: 8px;
         position: absolute;
         top: 55px;
@@ -243,7 +287,8 @@
         transform: translate(-50%, -50%);
         width: 100%;
     }
-    .subpr{
+
+    .subpr {
         font-size: 5px;
         position: absolute;
         top: 90px;
@@ -252,7 +297,8 @@
         width: 100%;
         box-sizing: border-box;
     }
-    .button-btn{
+
+    .button-btn {
         font-size: 6px;
         position: absolute;
         top: 130px;
@@ -267,7 +313,8 @@
         padding: 4px 8px;
         font-weight: bold;
     }
-    .subpr1{
+
+    .subpr1 {
         font-size: 6px;
         position: absolute;
         top: 65px;
@@ -276,7 +323,8 @@
         text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
         width: 100%;
     }
-    .sub3{
+
+    .sub3 {
         font-size: 8px;
         position: absolute;
         top: 34px;
@@ -285,7 +333,8 @@
         text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
         width: 100%;
     }
-    .sub4{
+
+    .sub4 {
         font-size: 9px;
         position: absolute;
         top: 43px;
@@ -294,14 +343,15 @@
         text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
         width: 100%;
     }
-    .button-btn1{
-            font-size: 6px;
-            position: absolute;
-            top: 130px;
-            right: 10%;
-            transform: translateY(-50%);
-            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
-            width: auto;
+
+    .button-btn1 {
+        font-size: 6px;
+        position: absolute;
+        top: 130px;
+        right: 10%;
+        transform: translateY(-50%);
+        text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+        width: auto;
         color: #2ec22e;
         background: linear-gradient(135deg, #6e16b2, #345ab2, #c29a18);
         border: 1px solid #e60d33;
@@ -310,5 +360,46 @@
         font-weight: bold;
     }
 
+    /* Catogery for laptop size*/
+    .ima-container {
+        display: flex;
+        grid-gap: 2px;
+        grid-template-rows: repeat(auto-fit, minmax(200px, 1fr));
+        width: 100%;
+        height: auto;
+        padding: 5px;
+        border: 1px solid #e60d33;
+        box-sizing: border-box;
 
+    }
+
+    .images-items {
+        width: 100%;
+        height: auto;
+        padding: 5px;
+        box-sizing: border-box;
+        image-rendering: auto;
+    }
+
+    .images-items img {
+        display: flex;
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+        overflow: visible;
+    }
+
+    /* kirana store ke banner*/
+    .kitnastorecontainerimg  img{
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+        display: block;
+        overflow: visible;
+    }
+    .kitnastorecontainerimg h2{
+        .desktop{
+            display: block;
+        }
+    }
 }
