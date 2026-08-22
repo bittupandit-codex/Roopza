@@ -348,7 +348,8 @@ header {
     border: 2px rgb(120 72 72 / 0.71) solid;
     width: auto;
     height: 200px;
-    background-color: rgb(120 72 72 / 0.71);
+    background-color: pink;
+    color: #3E2723;
     overflow: visible;
 }
 .p{
@@ -611,11 +612,12 @@ header {
     /* for footer */
     .container-footer{
         display: flex;
-        gap: 100px;
+        gap: 60px;
         border: 2px rgb(120 72 72 / 0.71) solid;
         width: auto;
         height: 200px;
-        background-color: rgb(120 72 72 / 0.71);
+        background-color: pink;
+        color: #3E2723;
         overflow: visible;
     }
     .p{
