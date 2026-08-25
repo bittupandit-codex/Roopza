@@ -35,56 +35,17 @@ header {
 }
 .container img{
     width: 100%;
-    height: auto;
+    height: 450px;
     overflow: visible;
-}
-.subp1 {
-    position: absolute;
-    top: 30%;
-    left: 8%;
-    transform: translate(-50%, -50%);
-    color: #025e02;
-    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
-    box-sizing: border-box;
-}
-.subp2{
-    position: absolute;
-    top: 37%;
-    left: 11%;
-    font-size: 25px;
-    transform: translate(-50%, -50%);
-    color: #267f26;
-    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
-    box-sizing: border-box;
-}
-.subpr{
-    position: absolute;
-    border: 1px solid rgb(248 248 248 / 0.15);
-    top: 45%;
-    left: 11%;
-    transform: translate(-50%, -50%);
-   color:black;
-    box-sizing: border-box;
 }
 /* Global Styles for home button B2B */
 .button-btn{
     position: absolute;
-    top: 65%;
-    left: 11%;
-    cursor: pointer;
-    animation: buttonAnimation 2s infinite alternate,
-    buttonGlow 1s infinite alternate;
-    transform: translate(-50%, -50%);
-    text-decoration: none;
-    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
-    box-sizing: border-box;
-
-    color: #2ec22e;
-    background: linear-gradient(135deg, #6e16b2, #345ab2, #c29a18);
-    border: 1px solid #e60d33;
-    border-radius: 10px;
-    padding: 4px 8px;
-    font-weight: bold;
+    top: 40%;
+    left: 24%;
+     border-radius: 10px;
+    font-size: 20px;
+    background-color: green;
 }
 /* for kirana store */
 .subp1 {
@@ -118,50 +79,21 @@ header {
 /* Global Styles for home button kirana store */
 .button-btn1{
     position: absolute;
-    top: 58%;
-    right: 24%;
-    font-size: 11px;
-    transform: translate(-42%, -40%);
+    top: 45%;
+    right: 25%;
+    cursor: pointer;
+    animation: buttonAnimation 2s infinite alternate,
+    buttonGlow 1s infinite alternate;
+    transform: translate(-50%, -50%);
     text-decoration: none;
     text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
     box-sizing: border-box;
 
-    color: #2ec22e;
-    background: linear-gradient(135deg, #6e16b2, #345ab2, #c29a18);
-    border: 2px solid #e60d33;
+   background-color: #8c0c24;
+    border: 1px solid #e60d33;
     border-radius: 10px;
-    padding: 6px 8px;
+    padding: 4px 8px;
     font-weight: bold;
-}
-.subpr1{
-    position: absolute;
-    border: 1px solid rgb(248 248 248 / 0.15);
-    top: 42%;
-    right: 19%;
-    transform: translate(-50%, -50%);
-    color: rgb(1 0 0 / 0.78);
-    box-sizing: border-box;
-}
-.sub3 {
-    position: absolute;
-    top: 17%;
-    right: 13%;
-    font-size: 23px;
-    transform: translate(-42%, -40%);
-    color: darkred;
-    text-box-edge: ideographic-ink;
-    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
-    box-sizing: border-box;
-}
-.sub4{
-    position: absolute;
-    top: 22%;
-    right: 11%;
-    font-size: 25px;
-    transform: translate(-42%, -40%);
-    color: red;
-    text-shadow: 8px 8px 4px rgba(0, 0, 0, 0.1);
-    box-sizing: border-box;
 }
 
 
@@ -390,96 +322,31 @@ header {
         overflow: visible;
     }
 
-    .subp1 {
-        font-size: 8px;
-        position: absolute;
-        top: 45px;
-        left: 52%;
-        transform: translate(-50%, -50%);
-        width: 100%;
-        box-sizing: border-box;
-    }
-
-    .subp2 {
-        font-size: 8px;
-        position: absolute;
-        top: 55px;
-        left: 52%;
-        transform: translate(-50%, -50%);
-        width: 100%;
-    }
-
-    .subpr {
-        font-size: 5px;
-        position: absolute;
-        top: 90px;
-        left: 50%;
-        transform: translate(-50%, -50%);
-        width: 100%;
-        box-sizing: border-box;
-    }
-
     .button-btn {
         font-size: 10px;
         position: absolute;
-        top: 190px;
-        left: 8%;
+        top: 150px;
+        left: 20%;
         transform: translateY(-50%);
         text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
         width: auto;
-        color: #2ec22e;
-        background: #cc4e20;
-        border: 1px solid #e60d33;
-        border-radius: 5px;
-        padding: 8px 7px;
-        font-weight: bold;
+        background: #0a3302;
+        border-radius: 10px;
     }
-
-    .subpr1 {
-        font-size: 6px;
-        position: absolute;
-        top: 65px;
-        left: 112%;
-        transform: translate(-50%, -50%);
-        text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
-        width: 100%;
-    }
-
-    .sub3 {
-        font-size: 8px;
-        position: absolute;
-        top: 34px;
-        left: 114%;
-        transform: translate(-50%, -50%);
-        text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
-        width: 100%;
-    }
-
-    .sub4 {
-        font-size: 9px;
-        position: absolute;
-        top: 43px;
-        left: 114%;
-        transform: translate(-50%, -50%);
-        text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
-        width: 100%;
-    }
-
     .button-btn1 {
         font-size: 10px;
         position: absolute;
-        top: 190px;
-        right: 10%;
-        padding: 8px 7px;
+        top: 155px;
+        right: 22%;
         transform: translateY(-50%);
         text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
         width: auto;
-        color: #2ec22e;
-        background: #ca2be2;
-        border: 1px solid #e60d33;
-        border-radius: 5px;
-        font-weight: bold;
+        background: #6c0404;
+        border-radius: 10px;
     }
+
+
+
 
     /* Catogery for mobile size*/
     .ima-container {
